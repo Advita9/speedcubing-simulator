@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>History of the Rubik's Cube</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+
+<style>
+
+/* ---------- Global ---------- */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Manrope;
+background:linear-gradient(#0b0f1a,#070b14);
+color:white;
+overflow-x:hidden;
+}
+
+/* ---------- Navbar ---------- */
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+padding:18px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(10,15,30,0.6);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+
+.logo{
+font-weight:700;
+letter-spacing:0.5px;
+}
+
+.nav-links a{
+margin-left:28px;
+color:#cfd8ff;
+text-decoration:none;
+}
+
+.nav-links a:hover{
+color:#8b7dff;
+}
+
+/* ---------- Hero ---------- */
+
+.hero{
+text-align:center;
+padding:140px 10% 60px;
+}
+
+.hero h1{
+font-size:3rem;
+margin-bottom:16px;
+}
+
+.hero p{
+color:#aab3d1;
+}
+
+/* ---------- Timeline ---------- */
+
+.timeline-wrapper{
+
+overflow-x:auto;
+scroll-snap-type:x mandatory;
+
+padding:80px 8% 120px;
+
+}
+
+.timeline{
+
+display:flex;
+gap:60px;
+
+}
+
+/* Hide scrollbar for clean look */
+
+.timeline-wrapper::-webkit-scrollbar{
+display:none;
+}
+
+.timeline-card{
+
+flex:0 0 420px;
+
+background:#0e1426;
+
+padding:40px;
+
+border-radius:18px;
+
+scroll-snap-align:center;
+
+box-shadow:0 20px 50px rgba(0,0,0,0.45);
+
+transition:transform 0.3s ease;
+
+}
+
+.timeline-card:hover{
+
+transform:translateY(-6px);
+
+}
+
+.timeline-card h2{
+
+font-size:2rem;
+margin-bottom:12px;
+color:#8b7dff;
+
+}
+
+.timeline-card p{
+
+color:#aab3d1;
+line-height:1.6;
+
+}
+
+/* ---------- Arrow Buttons ---------- */
+
+.controls{
+
+display:flex;
+justify-content:center;
+gap:30px;
+
+margin-bottom:100px;
+
+}
+
+.controls button{
+
+padding:12px 18px;
+
+font-size:18px;
+
+background:#8b7dff;
+
+border:none;
+
+border-radius:10px;
+
+cursor:pointer;
+
+transition:0.2s;
+
+}
+
+.controls button:hover{
+
+transform:scale(1.1);
+
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width:768px){
+
+.timeline-card{
+flex:0 0 300px;
+}
+
+.hero h1{
+font-size:2.4rem;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<!-- <nav>
+
+<div class="logo">Speedcubing</div>
+
+<div class="nav-links">
+<a href="../index.html#about">About</a>
+<a href="history.html">History</a>
+<a href="methods.html">Methods</a>
+<a href="simulator.html">Simulator</a>
+<a href="cubes.html">Cube Types</a>
+</div>
+
+</nav> -->
+
+<!-- Hero -->
+
+<section class="hero">
+
+<h1>The History of the Rubik's Cube</h1>
+
+<p>
+From a teaching tool in 1974 to a global puzzle phenomenon.
+</p>
+
+</section>
+
+
+<!-- Timeline -->
+
+<div class="timeline-wrapper" id="timeline">
+
+<div class="timeline">
+
+<div class="timeline-card">
+<h2>1974</h2>
+<p>
+Hungarian architect Ernő Rubik invents the cube while teaching spatial geometry.
+</p>
+</div>
+
+<div class="timeline-card">
+<h2>1980</h2>
+<p>
+The Rubik's Cube becomes a worldwide phenomenon and sells millions of units.
+</p>
+</div>
+
+<div class="timeline-card">
+<h2>1982</h2>
+<p>
+The first Rubik's Cube World Championship is held in Budapest.
+</p>
+</div>
+
+<div class="timeline-card">
+<h2>2003</h2>
+<p>
+The World Cube Association is founded, bringing standardized competitions.
+</p>
+</div>
+
+<div class="timeline-card">
+<h2>Today</h2>
+<p>
+Speedcubing has become a global competitive sport with thousands of events.
+</p>
+</div>
+
+</div>
+
+</div>
+
+
+<!-- Controls -->
+
+<div class="controls">
+
+<button onclick="scrollTimeline(-1)">◀</button>
+<button onclick="scrollTimeline(1)">▶</button>
+
+</div>
+
+
+<script>
+
+function scrollTimeline(direction){
+
+const timeline = document.getElementById("timeline");
+
+timeline.scrollBy({
+
+left: direction * 450,
+behavior: "smooth"
+
+});
+
+}
+
+</script>
+
+</body>
+</html>

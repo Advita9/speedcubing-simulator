@@ -1,0 +1,31 @@
+body{
+margin:0;
+font-family:Manrope;
+background:radial-gradient(circle at top,#121a33,#070b14);
+color:white;
+}
+
+.topbar{
+padding:20px 8%;
+background:rgba(10,15,30,0.7);
+}
+
+.history-hero{
+text-align:center;
+padding:120px 10%;
+}
+
+.timeline{
+max-width:900px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:80px;
+padding-bottom:100px;
+}
+
+.timeline-item{
+background:#0e1426;
+padding:40px;
+border-radius:12px;
+}

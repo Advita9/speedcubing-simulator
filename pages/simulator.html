@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Cube Simulator</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/simulator.css">
+
+</head>
+
+<body>
+
+<header class="topbar">
+  <div class="logo">Speedcubing</div>
+  <a href="../index.html" class="home-link">Back to Home</a>
+</header>
+
+<div class="controls">
+    <button onclick="moveRelative('R')">R</button>
+    <button onclick="moveRelative('R', true)">R'</button>
+
+    <button onclick="moveRelative('U')">U</button>
+    <button onclick="moveRelative('U', true)">U'</button>
+
+    <button onclick="moveRelative('D')">D</button>
+    <button onclick="moveRelative('D', true)">D'</button>
+
+    <button onclick="moveRelative('L')">L</button>
+    <button onclick="moveRelative('L', true)">L'</button>
+
+    <button onclick="moveRelative('F')">F</button>
+    <button onclick="moveRelative('F', true)">F'</button>
+    <button onclick="scramble()">Scramble</button>
+    <button onclick="resetCube()">Reset</button>
+
+    <button onclick="prepareSolve()">Prepare Solve</button>
+    <button onclick="stepSolve()">Step Forward</button>
+    <button onclick="autoSolve()">Auto Solve</button>
+</div>
+
+<div class="mode-bar">
+  <span id="modeLabel">Mode: Locked</span>
+  <button id="modeBtn" onclick="toggleMode()">Unlock</button>
+</div>
+
+<div class="scene">
+  <div class="cube" id="cube">
+
+    <div class="face front">
+      <div class="square green"></div><div class="square green"></div><div class="square green"></div>
+      <div class="square green"></div><div class="square green"></div><div class="square green"></div>
+      <div class="square green"></div><div class="square green"></div><div class="square green"></div>
+    </div>
+
+    <div class="face back">
+      <div class="square blue"></div><div class="square blue"></div><div class="square blue"></div>
+      <div class="square blue"></div><div class="square blue"></div><div class="square blue"></div>
+      <div class="square blue"></div><div class="square blue"></div><div class="square blue"></div>
+    </div>
+
+    <div class="face right">
+      <div class="square red"></div><div class="square red"></div><div class="square red"></div>
+      <div class="square red"></div><div class="square red"></div><div class="square red"></div>
+      <div class="square red"></div><div class="square red"></div><div class="square red"></div>
+    </div>
+
+    <div class="face left">
+      <div class="square orange"></div><div class="square orange"></div><div class="square orange"></div>
+      <div class="square orange"></div><div class="square orange"></div><div class="square orange"></div>
+      <div class="square orange"></div><div class="square orange"></div><div class="square orange"></div>
+    </div>
+
+    <div class="face top">
+      <div class="square white"></div><div class="square white"></div><div class="square white"></div>
+      <div class="square white"></div><div class="square white"></div><div class="square white"></div>
+      <div class="square white"></div><div class="square white"></div><div class="square white"></div>
+    </div>
+
+    <div class="face bottom">
+      <div class="square yellow"></div><div class="square yellow"></div><div class="square yellow"></div>
+      <div class="square yellow"></div><div class="square yellow"></div><div class="square yellow"></div>
+      <div class="square yellow"></div><div class="square yellow"></div><div class="square yellow"></div>
+    </div>
+
+  </div>
+</div>
+<div class="instructions">
+  Drag with mouse to rotate the cube
+</div>
+
+<script src="../js/simulator.js"></script>
+
+</body>
+</html>

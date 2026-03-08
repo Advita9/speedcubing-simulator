@@ -1,0 +1,200 @@
+/* ---------- Base ---------- */
+
+body {
+  margin: 0;
+  font-family: 'Manrope', sans-serif;
+  background: radial-gradient(circle at top, #121a33, #070b14);
+  color: white;
+  height: 100vh;
+  overflow: hidden;
+}
+
+
+/* ---------- Navbar ---------- */
+
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 18px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  backdrop-filter: blur(12px);
+  background: rgba(10, 15, 30, 0.6);
+  z-index: 1000;
+}
+
+.logo {
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.nav-links a {
+  position: relative;
+  margin-left: 28px;
+  color: #cfd8ff;
+  text-decoration: none;
+}
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0;
+  height: 2px;
+  background: #8b7dff;
+  transition: 0.25s;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+/* ---------- Top Bar ---------- */
+
+.topbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 18px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(10, 15, 30, 0.6);
+  backdrop-filter: blur(12px);
+  z-index: 1000;
+}
+
+.logo {
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: white;
+}
+
+.home-link {
+  text-decoration: none;
+  color: #b79cff;
+  font-weight: 600;
+  transition: 0.25s;
+}
+
+.home-link:hover {
+  color: #ffffff;
+}
+
+/* ---------- Scene ---------- */
+
+.scene {
+  width: 300px;
+  height: 300px;
+  perspective: 900px;
+  margin: 120px auto 0;
+}
+
+/* ---------- Cube ---------- */
+
+.cube {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transform-style: preserve-3d;
+  transform: rotateX(-25deg) rotateY(35deg);
+  transition: transform 0.2s;
+}
+
+/* ---------- Faces ---------- */
+
+.face {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4px;
+  padding: 4px;
+  background: #111;
+  border-radius: 10px;
+}
+
+.front  { transform: rotateY(0deg) translateZ(150px); }
+.back   { transform: rotateY(180deg) translateZ(150px); }
+.right  { transform: rotateY(90deg) translateZ(150px); }
+.left   { transform: rotateY(-90deg) translateZ(150px); }
+.top    { transform: rotateX(90deg) translateZ(150px); }
+.bottom { transform: rotateX(-90deg) translateZ(150px); }
+
+/* ---------- Squares ---------- */
+
+.square { border-radius: 4px; }
+
+.white  { background: #ffffff; }
+.yellow { background: #ffd500; }
+.red    { background: #d90429; }
+.orange { background: #ff6d00; }
+.blue   { background: #2962ff; }
+.green  { background: #00c853; }
+
+/* ---------- Instructions ---------- */
+
+.instructions {
+  text-align: center;
+  margin-top: 30px;
+  color: #aab3d1;
+  font-size: 0.95rem;
+}
+
+/* ----------- action styles ------- */
+.controls {
+  margin-top: 90px;
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.controls button {
+  padding: 10px 16px;
+  background: rgba(139,125,255,0.2);
+  border: 1px solid #8b7dff;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.controls button:hover {
+  background: rgba(139,125,255,0.4);
+}
+
+.mode-bar {
+  margin-top: 90px;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  justify-content: center;
+}
+
+.mode-bar span {
+  font-weight: 600;
+  color: #aab3d1;
+}
+
+.mode-bar button {
+  padding: 10px 18px;
+  background: rgba(139,125,255,0.25);
+  border: 1px solid #8b7dff;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.mode-bar button:hover {
+  background: rgba(139,125,255,0.45);
+}
+
+.cube.solve-mode {
+  outline: 3px solid #8b7dff;
+}

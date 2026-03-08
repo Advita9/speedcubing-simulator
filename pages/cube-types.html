@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Cube Types</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/cubes.css">
+
+</head>
+
+<body>
+
+<!-- <nav>
+
+<div class="logo">Speedcubing</div>
+
+<div class="nav-links">
+<a href="../index.html#about">About</a>
+<a href="history.html">History</a>
+<a href="methods.html">Methods</a>
+<a href="simulator.html">Simulator</a>
+<a href="cubes.html">Cube Types</a>
+</div>
+
+</nav> -->
+<section class="hero">
+
+<h1>Different Cube Types</h1>
+
+<p>Explore the different puzzles used in speedcubing competitions.</p>
+
+</section>
+
+<section class="cube-grid">
+
+<div class="cube-card" onclick="openCube(
+'2×2 Cube',
+'Also called the Pocket Cube. A simpler version with only corner pieces.',
+'https://cdn.shopify.com/s/files/1/0270/0342/0758/files/2x2_c54d2ef9-376c-43fe-b319-380d8c24553d.png?v=1737714117'
+)">
+  <h3>2×2 Cube</h3>
+  <p>
+  Also called the Pocket Cube. A simpler version with only corner pieces.
+  </p>
+</div>
+
+
+<div class="cube-card" onclick="openCube(
+'3×3 Cube',
+'The classic Rubik’s Cube and the most popular puzzle in the world.',
+'https://cdn.shopify.com/s/files/1/0270/0342/0758/files/3x3_4561c781-34c5-4d17-8cd7-f317018aae53.png?v=1737714096'
+)">
+<h3>3×3 Cube</h3>
+<p>The classic Rubik’s Cube and the most popular puzzle in the world.</p>
+</div>
+
+
+<div class="cube-card" onclick="openCube(
+'4×4 Cube',
+'Known as Rubik’s Revenge. Requires parity algorithms.',
+'https://cdn.shopify.com/s/files/1/0270/0342/0758/files/4x4_661a78eb-60e8-4e11-ae2a-db766e067ad6.png?v=1737714139'
+)">
+<h3>4×4 Cube</h3>
+<p>Known as Rubik’s Revenge, it has no fixed centers.</p>
+</div>
+
+
+<div class="cube-card" onclick="openCube(
+'5×5 Cube',
+'A larger cube requiring more advanced reduction techniques.',
+'https://speedcubeshop.com/cdn/shop/files/yj-pocket-cube-5x5-mini-magnetic-5_8cm-stickerless.jpg?v=1765327316&width=1000'
+)">
+<h3>5×5 Cube</h3>
+<p>A larger cube requiring more advanced reduction techniques.</p>
+</div>
+
+
+<div class="cube-card" onclick="openCube(
+'Pyraminx',
+'A tetrahedron shaped puzzle solved extremely quickly by experts.',
+'https://5.imimg.com/data5/VF/AQ/MY-6975226/rubiks-cube-pyraminx-3-d-brain-teaser-educational-puzzle-toy-1000x1000.jpg'
+)">
+<h3>Pyraminx</h3>
+<p>A tetrahedron-shaped puzzle solved in seconds.</p>
+</div>
+
+
+<div class="cube-card" onclick="openCube(
+'Megaminx',
+'A 12 sided dodecahedron puzzle.',
+'https://m.media-amazon.com/images/I/41ExmJdC-dL._SY300_SX300_QL70_FMwebp_.jpg'
+)">
+<h3>Megaminx</h3>
+<p>A dodecahedron puzzle with 12 sides.</p>
+</div>
+
+</section>
+
+<div id="cubeModal" class="modal">
+
+<div class="modal-content">
+
+<span class="close" onclick="closeCube()">&times;</span>
+
+<h2 id="cubeTitle"></h2>
+
+<img id="cubeImage" src="" alt="Cube Image">
+
+<p id="cubeDesc"></p>
+
+</div>
+
+</div>
+
+<script>
+
+function openCube(title, desc, img){
+
+document.getElementById("cubeTitle").innerText = title;
+document.getElementById("cubeDesc").innerText = desc;
+document.getElementById("cubeImage").src = img;
+
+document.getElementById("cubeModal").style.display = "flex";
+
+}
+
+function closeCube(){
+
+document.getElementById("cubeModal").style.display = "none";
+
+}
+
+</script>
+</body>
+</html>
